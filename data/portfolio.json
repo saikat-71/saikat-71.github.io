@@ -2,7 +2,7 @@
   "version": 5,
   "site": {
     "repo": "saikat-71/saikat-71.github.io",
-    "lastUpdated": "2026-10-29",
+    "lastUpdated": "2026-12-20",
     "name": "Md Sobahan Hasan Saikat",
     "url": "https://saikat-71.github.io/",
     "analytics": {
@@ -572,6 +572,44 @@
       "featured": false,
       "id": "ml",
       "liveUrl": ""
+    },
+    {
+      "title": "Medical Report Sharing & Access System",
+      "label": "Secure Healthcare Platform",
+      "description": "A secure digital platform for managing, storing, and sharing medical reports with patient-controlled access permissions.",
+      "overview": "Medical Report Sharing & Access System is a centralized healthcare platform designed to help patients manage their medical records digitally and securely share them with authorized doctors and healthcare institutions. It provides role-based functionalities for patients, doctors, laboratory staff, hospital administrators, and system administrators.",
+      "problem": "Patients often struggle to maintain physical medical reports and share their medical history across different hospitals and diagnostic centers. This can lead to delays, repeated medical tests, paperwork, and difficulties accessing previous medical records.",
+      "solution": "The proposed system provides centralized digital medical report management with controlled sharing permissions. Patients can access, download, and share their reports with selected doctors. The system also supports report uploads by laboratory staff, hospital-level user management, permission expiry and revocation, notifications, and activity monitoring.",
+      "tech": [
+        "Software Requirements Specification (SRS)",
+        "UML Diagrams",
+        "Draw.io",
+        "Figma",
+        "Microsoft Excel",
+        "COCOMO Model"
+      ],
+      "role": "Software Requirements Engineering | System Analysis & Design",
+      "category": "Healthcare Technology",
+      "highlights": [
+        "Centralized digital medical report management",
+        "Patient-controlled medical report sharing",
+        "Role-based access control",
+        "Secure login and permission management",
+        "Report upload, viewing, and downloading",
+        "Permission expiry and access revocation",
+        "Doctor and laboratory staff management",
+        "Hospital and user administration",
+        "Medical report notifications",
+        "Activity monitoring and audit logs",
+        "UML diagrams and database relationship design",
+        "Project estimation using the Basic COCOMO model"
+      ],
+      "repo": "https://github.com/saikat-71/medical-report-sharing-access-system",
+      "liveUrl": "",
+      "report": "documents/SRE_Medical Report Sharing & Access System.pdf",
+      "cover": "images/projects/medical-report-sharing-access-system-secure-medical-report-sharing-interface.png",
+      "featured": false,
+      "id": "medical-report-sharing-access-system-mxvxexij"
     }
   ],
   "experience": [
@@ -783,6 +821,37 @@
       "report": "documents/PDF_E-Commerce_Sales_Forecasting_Using_Machine_Learning_and_Interactive_Visualization.pdf",
       "presentation": "",
       "id": "forecasting"
+    },
+    {
+      "title": "Design of a Secure Patient-Centric Medical Report Sharing System Using Hybrid Access Control and Dynamic Consent Management",
+      "type": "Applied Research / Design Science Research",
+      "method": "Design Science Research Methodology (DSRM)",
+      "dataset": "Synthea Synthetic Clinical Records | Custom Access Control Dataset (to be developed) | Simulated patient, doctor, medical report and access permission scenarios",
+      "models": "Role-Based Access Control (RBAC) | Attribute-Based Access Control (ABAC) | Hybrid RBAC-ABAC Model | Dynamic Consent Management | Policy-Based Access Control",
+      "status": "Proposed – Requirements Analysis Completed | Implementation and experimental evaluation are planned for future work.",
+      "liveUrl": "",
+      "abstract": "This research proposes a secure, patient-centric medical report sharing system that integrates Role-Based Access Control (RBAC), Attribute-Based Access Control (ABAC), and Dynamic Consent Management. The system allows patients to control access to their medical reports by selecting authorized doctors, defining permissions, setting access expiration periods, and revoking access when necessary. It also incorporates policy-based authorization, encryption, and audit logging to improve data privacy, security, and accountability. The proposed framework will be evaluated using synthetic healthcare records and a customized access control dataset.",
+      "problem": "Medical reports are often distributed across multiple hospitals, clinics, and diagnostic laboratories, making it difficult for patients and doctors to access historical medical information. Existing sharing mechanisms also face challenges in maintaining patient privacy, controlling unauthorized access, and managing report-sharing permissions.",
+      "gap": "Existing healthcare data-sharing approaches often rely on complex technologies such as blockchain, smart contracts, and advanced encryption, which may introduce implementation costs, computational overhead, and scalability challenges. There is a need for a manageable framework that combines role-based permissions, contextual attributes, and dynamic patient consent within a unified authorization workflow.",
+      "methodology": "The research follows Design Science Research Methodology (DSRM), consisting of:\n1. Problem identification and motivation.\n2. Definition of research objectives.\n3. Design and development of the proposed framework.\n4. Demonstration through simulated healthcare scenarios.\n5. Evaluation against traditional RBAC.\n6. Communication of research findings.\nThe proposed system evaluates access requests based on user roles, contextual attributes, policies, and patient consent. It also incorporates encryption and audit logging.",
+      "results": "The research has established a proposed system design, including its overall workflow, system architecture, and conceptual UML class diagram. The requirements analysis stage has been completed.\n\nExperimental results are not yet available. Future evaluation will compare the proposed hybrid RBAC-ABAC model with traditional RBAC based on:\n- Authorization decision accuracy.\n- Handling of unauthorized access attempts.\n- Access request response time.\n- Permission revocation time.",
+      "tags": [
+        "Patient-Centric Healthcare",
+        "Medical Report Sharing",
+        "Healthcare Data Security",
+        "RBAC",
+        "ABAC",
+        "Hybrid Access Control",
+        "Dynamic Consent Management",
+        "Data Privacy",
+        "Access Control",
+        "HL7 FHIR",
+        "Design Science Research"
+      ],
+      "featured": true,
+      "report": "documents/design-of-a-secure-patient-centric-medical-report-shari-design-of-a-secure-patient-centric-medical-report-shari.pdf",
+      "presentation": "documents/design-of-a-secure-patient-centric-medical-report-shari-secure-patient-centric-medical-report-sharing-system.pptx",
+      "id": "design-of-a-secure-patient-centric-medical-report-shari-mxvxretn"
     }
   ],
   "researchInterests": [
