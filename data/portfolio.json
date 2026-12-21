@@ -2,7 +2,7 @@
   "version": 5,
   "site": {
     "repo": "saikat-71/saikat-71.github.io",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "name": "Md Sobahan Hasan Saikat",
     "url": "https://saikat-71.github.io/",
     "analytics": {
@@ -450,82 +450,6 @@
       "cover": "images/projects/movie-management-system-movie-management-system.webp",
       "featured": false,
       "id": "movie-management-system-muy4l2pi"
-    },
-    {
-      "title": "Personal Portfolio Website",
-      "label": "Portfolio",
-      "description": "A modern, responsive personal portfolio website showcasing my skills, projects, academic background, research work, and professional experience.",
-      "overview": "Designed and developed a personal portfolio website to present my technical skills, academic achievements, research activities, and projects in a professional and interactive way. The website includes a responsive interface, interactive UI elements, project showcases, and an admin dashboard for managing portfolio content.",
-      "problem": "I needed a centralized, professional online platform to showcase my work, demonstrate my technical abilities, and make it easier for recruiters, collaborators, and potential clients to explore my background and projects.",
-      "solution": "Built a responsive portfolio website with organized content sections, interactive components, modern visual effects, project and research showcases, and an admin dashboard for managing website content. Focused on usability, responsive design, accessibility, and maintainable code.",
-      "tech": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "JSON",
-        "Git",
-        "GitHub Pages",
-        "Cloudflare"
-      ],
-      "role": "Solo Developer / Personal Project",
-      "category": "Web Development",
-      "highlights": [
-        "Responsive design for desktop, tablet, and mobile devices",
-        "Interactive project showcase with search and filtering",
-        "Dedicated sections for skills, education, research, and professional experience",
-        "Admin dashboard for managing portfolio content",
-        "Dynamic content management using JSON",
-        "Interactive UI animations and scroll effects",
-        "Dark and light theme support",
-        "Image preview and modal interactions",
-        "SEO and social media metadata integration",
-        "GitHub-based version control and deployment"
-      ],
-      "repo": "https://github.com/saikat-71/saikat-71.github.io",
-      "liveUrl": "https://shsaikat.pages.dev/",
-      "report": "",
-      "cover": "images/projects/personal-portfolio-website-personal-portfolio-website.webp",
-      "featured": false,
-      "id": "personal-portfolio-website-mvrzb8a5"
-    },
-    {
-      "title": "Touchline — Football League Manager",
-      "label": "Football League Management Platform",
-      "description": "A responsive web application for managing football leagues, player databases, team operations, auctions, transfers, fixtures, and standings with Supabase-powered authentication and data management.",
-      "overview": "Touchline — Football League Manager is a web-based platform designed to simplify football tournament and league management. It provides a centralized interface for managing player records, organizing teams, conducting player auctions, tracking transfers, and maintaining fixtures, match results, and league standings. The application features role-based access for administrators and users, along with a responsive interface for desktop, tablet, and mobile devices.",
-      "problem": "Managing a football tournament manually can make it difficult to maintain player records, organize squads, track auction activity, manage transfers, and keep standings updated. Scattered spreadsheets and manual record-keeping can also lead to inconsistent data and unnecessary administrative work.",
-      "solution": "Developed a centralized web application with a responsive dashboard, authentication, role-based administration, and database-backed league management. Supabase provides authentication and PostgreSQL data storage, while player import functionality supports bulk player registration from Excel or CSV files. Players can be imported as free agents without assigning team ownership, allowing administrators to organize teams and ownership separately.",
-      "tech": [
-        "Web Development",
-        "Supabase",
-        "PostgreSQL",
-        "Supabase Authentication",
-        "Row Level Security (RLS)",
-        "SheetJS",
-        "Web App Manifest",
-        "GitHub Pages"
-      ],
-      "role": "Personal Project / Full-Stack Web Application Development",
-      "category": "Web Application, Sports Management, Database Management",
-      "highlights": [
-        "Responsive dashboard for desktop, tablet, and mobile devices.",
-        "Supabase authentication with administrator and user roles.",
-        "Player database management with bulk Excel/CSV import support.",
-        "Player-only import workflow with free-agent status and no team ownership assignment.",
-        "Team and squad management capabilities.",
-        "Football player auction and bidding workflow.",
-        "Player transfer management.",
-        "Fixture scheduling, match results, and league standings.",
-        "Administrative tools for account management and league operations.",
-        "Touchline branding with mobile Home Screen icon support.",
-        "GitHub Pages deployment for public web access."
-      ],
-      "repo": "https://github.com/saikat-71/Football-League-Manager",
-      "liveUrl": "https://saikat-71.github.io/Football-League-Manager/",
-      "report": "",
-      "cover": "images/projects/football-league-manager-football-league-manager.jpg",
-      "featured": false,
-      "id": "football-league-manager-mvpe5m9w"
     },
     {
       "title": "Interactive Animated Environment Using OpenGL",
